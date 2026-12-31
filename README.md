@@ -79,6 +79,7 @@ Companion site: [freestack.kuyacarlo.dev](https://freestack.kuyacarlo.dev) · re
 - **[Trigger.dev](https://trigger.dev)**: Long-running Node jobs with observability. Limits: Generous free tier. Who: anyone. Cost: free forever. commercial ok.
 - **[Upstash QStash](https://upstash.com/qstash)**: HTTP queue that wakes serverless endpoints. Limits: 500 messages/day. Who: anyone. Cost: free forever. commercial ok.
 - **[Pipedream / n8n Cloud](https://pipedream.com)**: Glue APIs together without writing glue code. Limits: Free workflow caps. Who: anyone. Cost: free forever. check ToS.
+- **[Zipline](https://zipline.fast)**: Linux runners for GitHub Actions, from 2 to 64 vCPU. Limits: 12,000 vCPU-minutes/mo · no CC. Who: anyone. Cost: free forever. commercial ok.
 
 ## Observability
 
